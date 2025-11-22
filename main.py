@@ -9,7 +9,7 @@ class ValutaApp:
     def __init__(self, master):
         self.master = master
         self.master.title("ValutaNapló - TD")
-        self.master.geometry("520x600")  # Kicsit megnöveltem az ablakot, hogy kényelmesen elférjen a gomb
+        self.master.geometry("520x600")
 
 
         adatbazis_TD.adatbazis_init_TD()
