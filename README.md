@@ -1,4 +1,6 @@
-Készítette: Tóth Dávid (B3U5IO)
+Készítette:
+
+Tóth Dávid (B3U5IO)
 
 A projekt egy valuta váltó program ami váltáskor lekéri a legfrisebb napi árfolyamot, és ezt egy adatbázisba elmenti, hogy a felhasználó később ezt naplózhassa,
 esetleg adatbázisban használja.
