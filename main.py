@@ -22,7 +22,7 @@ class ValutaApp:
 
     def felepites(self):
 
-        lbl_cim = tk.Label(self.master, text="Valuta Váltó és Napló (TD)", font=("Arial", 16, "bold"))
+        lbl_cim = tk.Label(self.master, text="-Valuta Váltó-", font=("Arial", 16, "bold"))
         lbl_cim.pack(pady=10)
 
 
