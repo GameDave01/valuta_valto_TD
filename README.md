@@ -81,7 +81,7 @@ mentes_sql_TD(): Új rekord beszúrása az adatbázisba (INSERT).
 
 
 
-## Osztály(ok)
+## Osztályok
 
 - ValutaApp (a main.py fájlban):
 
